@@ -1,23 +1,28 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "app": {
+      "root": ".",
+      "framework": "vite"
+    },
+    "reshmi-portfolio-api": {
+      "root": "server",
+      "framework": "express",
+      "buildCommand": "npm install"
+    }
+  },
   "rewrites": [
     {
-      "source": "/((?!assets|resume\\.pdf|favicon\\.svg).*)",
-      "destination": "/index.html"
-    }
-  ],
-  "headers": [
+      "source": "/api/(.*)",
+      "destination": {
+        "service": "reshmi-portfolio-api"
+      }
+    },
     {
-      "source": "/resume.pdf",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/pdf"
-        },
-        {
-          "key": "Content-Disposition",
-          "value": "inline; filename=\"Reshmi_Begum_Resume.pdf\""
-        }
-      ]
+      "source": "/(.*)",
+      "destination": {
+        "service": "app"
+      }
     }
   ]
 }
