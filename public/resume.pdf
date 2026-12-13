@@ -1,0 +1,120 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 8945 >>
+stream
+0.080 0.090 0.100 rg 0.00 712.00 612.00 80.00 re f
+0.560 0.660 0.550 rg 0.00 710.00 612.00 2.20 re f
+BT /F2 20.0 Tf 0.960 0.945 0.900 rg 1 0 0 1 40.00 758.00 Tm (RESHMI BEGUM) Tj ET
+BT /F1 10.0 Tf 0.640 0.720 0.600 rg 1 0 0 1 40.00 742.00 Tm (B.Tech CSE Student & Full-Stack Developer  |  Applied AI & Data Builder) Tj ET
+BT /F1 8.5 Tf 0.780 0.760 0.720 rg 1 0 0 1 40.00 725.00 Tm (Hyderabad, India  |  Teegala Krishna Reddy Engineering College \(TKREC\)) Tj ET
+BT /F1 8.5 Tf 0.960 0.945 0.900 rg 1 0 0 1 350.00 758.00 Tm (reshmibegum207@gmail.com) Tj ET
+BT /F1 8.5 Tf 0.960 0.945 0.900 rg 1 0 0 1 350.00 745.00 Tm (+91 9347202977) Tj ET
+BT /F1 8.3 Tf 0.640 0.720 0.600 rg 1 0 0 1 350.00 732.00 Tm (github.com/reshmibegum207-beep) Tj ET
+BT /F1 8.3 Tf 0.640 0.720 0.600 rg 1 0 0 1 350.00 719.00 Tm (linkedin.com/in/reshmi-begum-b155522b1) Tj ET
+BT /F2 9.5 Tf 0.240 0.380 0.280 rg 1 0 0 1 40.00 690.00 Tm (PROFILE & EDUCATION) Tj ET
+0.560 0.660 0.550 RG 0.90 w 40.00 686.00 m 572.00 686.00 l S
+BT /F2 8.6 Tf 0.110 0.130 0.160 rg 1 0 0 1 42.00 675.00 Tm (B.Tech in Computer Science & Engineering ? Teegala Krishna Reddy Engineering College \(TKREC\), Hyderabad) Tj ET
+BT /F1 8.4 Tf 0.220 0.240 0.270 rg 1 0 0 1 42.00 664.00 Tm (Full-stack developer and applied AI builder delivering deployed web apps, fraud graph systems, civic AI assistants, and) Tj ET
+BT /F1 8.4 Tf 0.220 0.240 0.270 rg 1 0 0 1 42.00 653.50 Tm (conversational chatbots. Focused on production-ready React/Node/Supabase architectures and recruiter-ready engineering impact.) Tj ET
+BT /F2 9.5 Tf 0.240 0.380 0.280 rg 1 0 0 1 40.00 635.50 Tm (TECHNICAL SKILLS) Tj ET
+0.560 0.660 0.550 RG 0.90 w 40.00 631.50 m 572.00 631.50 l S
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 620.50 Tm (- Full-Stack Engineering:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 154.75 620.50 Tm (React, Vite, Tailwind CSS, Node.js, Express, Supabase / PostgreSQL,) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 610.10 Tm (REST APIs, Git/GitHub, Vercel & Render) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 599.70 Tm (- Building with AI & Data:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 159.10 599.70 Tm (Generative AI & LLM Workflows, Prompt Engineering, AI Agents &) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 589.30 Tm (Chatbots, Fraud & Network Pattern Detection, ML Fundamentals, Data Science & Analytics, UiPath) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 578.90 Tm (  Automation) Tj ET
+BT /F2 9.5 Tf 0.240 0.380 0.280 rg 1 0 0 1 40.00 560.50 Tm (KEY PROJECTS \(ALL 6 LIVE DEPLOYMENTS\)) Tj ET
+0.560 0.660 0.550 RG 0.90 w 40.00 556.50 m 572.00 556.50 l S
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 545.50 Tm (- LumoUs [Flagship]:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 133.00 545.50 Tm (Child safety awareness interactive game. Live: lumo-us.vercel.app) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 535.10 Tm (- FraudGraph AI [Flagship]:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 163.45 535.10 Tm (Detects transaction fraud by uncovering hidden network patterns &) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 524.70 Tm (entity links. Live: nimble-trace-graph-pro.base44.app) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 514.30 Tm (- AI Civic Action Engine [Flagship]:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 202.60 514.30 Tm (Assists citizens with civic/criminal case guidance, RTI) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 503.90 Tm (drafts & central scheme apps. Live: ai-civic-engine.vercel.app) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 493.50 Tm (- Phishing Evidence:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 133.00 493.50 Tm (Detects everyday social life fraud & scam patterns via AI-assisted evidence) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 483.10 Tm (  analysis.) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 472.70 Tm (- F1 Paddock:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 102.55 472.70 Tm (Live data representation and interactive visualization of Formula 1 race telemetry) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 462.30 Tm (and drivers \(f1-paddock.ai.studio\).) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 451.90 Tm (- Pegasus Chatbot:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 124.30 451.90 Tm (Automated student placement guidance & interview readiness chatbot \(Botpress\).) Tj ET
+BT /F2 9.5 Tf 0.240 0.380 0.280 rg 1 0 0 1 40.00 433.50 Tm (HACKATHONS, COMPETITIONS & TECH EVENTS \(9 HIGHLIGHTS\)) Tj ET
+0.560 0.660 0.550 RG 0.90 w 40.00 429.50 m 572.00 429.50 l S
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 418.50 Tm (- Six-Day Workshop on Generative AI ? Winner & Coordinator:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 302.65 418.50 Tm (TKREC CSE Dept & GenAI Pioneer \(Sept 7-12,) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 408.10 Tm (  2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 397.70 Tm (- SKHYKR 2K26 \(Hidden Truth\) ? 1st Place:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 224.35 397.70 Tm (TKR College of Engineering and Technology CSE \(Feb 17-18,) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 387.30 Tm (  2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 376.90 Tm (- VISTERA 2026 ? 36-Hour National Hackathon:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 237.40 376.90 Tm (CSE \(AI&ML\) & ISTE Student Chapter \(2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 366.50 Tm (- QuantumArena at TKREC:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 150.40 366.50 Tm (Teegala Krishna Reddy Engineering College \(TKREC\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 356.10 Tm (- SHINORA-26 Idea Presentation:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 180.85 356.10 Tm (TKREC ECE Dept 2-Day National Level Tech Fest \(Mar 13-14, 2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 345.70 Tm (- AI Impact on Cyber Security Session:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 211.30 345.70 Tm (TKREC CSE Dept & TechSprint Club \(Oct 3, 2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 335.30 Tm (- SPECTRUM 2K25 \(AI - Mirror Challenge\):) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 220.00 335.30 Tm (TKRCET CSE Dept \(Nov 24-25, 2025\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 324.90 Tm (- FABRIX INSIDE 2.0:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 133.00 324.90 Tm (Microsoft Fabric User Group Hyderabad & Student Nexus at Microsoft Office \(Oct 25,) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 314.50 Tm (  2025\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 304.10 Tm (- Kalam's Space Convention 2K25:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 185.20 304.10 Tm (Kalam's Institute of Youth Excellence \(ISRO Space Tutor\), GMR) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 293.70 Tm (Convention Hyd \(Oct 15, 2025\)) Tj ET
+BT /F2 9.5 Tf 0.240 0.380 0.280 rg 1 0 0 1 40.00 275.30 Tm (CERTIFICATIONS \(8 VERIFIED CREDENTIALS\)) Tj ET
+0.560 0.660 0.550 RG 0.90 w 40.00 271.30 m 572.00 271.30 l S
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 260.30 Tm (- Career Essentials in Generative AI:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 206.95 260.30 Tm (Microsoft & LinkedIn Learning \(Sept 9, 2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 249.90 Tm (- Accredited Generative AI Fundamentals:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 220.00 249.90 Tm (Databricks Academy \(Sept 9, 2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 239.50 Tm (- Introduction to Modern AI:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 167.80 239.50 Tm (Cisco Networking Academy \(Sept 9, 2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 229.10 Tm (- Prompt Engineering for Everyone \(AI0117EN\):) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 241.75 229.10 Tm (Cognitive Class / IBM Developer Skills Network \(Sept 10,) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 44.00 218.70 Tm (  2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 208.30 Tm (- Introduction to Automation:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 172.15 208.30 Tm (UiPath \(Sept 8, 2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 197.90 Tm (- Data Science & Analytics:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 163.45 197.90 Tm (HP LIFE / HP Foundation \(Sept 11, 2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 187.50 Tm (- Intro to Machine Learning:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 167.80 187.50 Tm (Kaggle \(Sept 11, 2026\)) Tj ET
+BT /F2 8.3 Tf 0.110 0.130 0.160 rg 1 0 0 1 44.00 177.10 Tm (- What Is Generative AI?:) Tj ET
+BT /F1 8.3 Tf 0.220 0.240 0.270 rg 1 0 0 1 154.75 177.10 Tm (LinkedIn Learning \(Sept 9, 2026\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+9399
+%%EOF

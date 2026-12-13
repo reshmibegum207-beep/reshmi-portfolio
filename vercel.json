@@ -1,0 +1,23 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!assets|resume\\.pdf|favicon\\.svg).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/resume.pdf",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Reshmi_Begum_Resume.pdf\""
+        }
+      ]
+    }
+  ]
+}
